@@ -1,5 +1,3 @@
-# Changelog
-
 > <span style="background-color: #FFFF00"> **_NOTE:_** SDK builds from 3.2.4 and up are code-signed and include a PrivacyInfo.xcprivacy file.</span>
 
 ## 3.6.0--rc1
