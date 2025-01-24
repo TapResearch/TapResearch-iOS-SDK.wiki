@@ -31,20 +31,23 @@
 **Release Date: Oct 28, 2024**
 - Improved survey inventory, stability.
 
-## v3.4.1 
+## ~~v3.4.1~~
 **Release Date: Oct 17, 2024**
-(Deprecated)
+> [!CAUTION]
+> Deprecated, please use a newer version.
 - Improve error reporting from SDK to app.
 
-## v3.4.0
+## ~~v3.4.0~~
 **Release Date: Oct 4, 2024**
-(Deprecated)
+> [!CAUTION]
+> Deprecated, please use a newer version.
 - Added Survey Wall Preview feature.
 - Updated anti-fraud measures.
 
-## v3.4.0-beta01
+## ~~v3.4.0-beta01~~
 **Release Date: Aug 19, 2024**
-(Deprecated)
+> [!CAUTION]
+> Deprecated, please use a newer version.
 - Added additional reward and Quick Questions callback setters.
 
 ## v3.2.10
