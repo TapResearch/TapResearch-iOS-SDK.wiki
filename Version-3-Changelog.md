@@ -1,5 +1,22 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** SDK builds from 3.2.4 and up are code-signed and include a PrivacyInfo.xcprivacy file.</span>
 
+## v3.6.0--rc5
+**Release Date: Mar 26, 2025**
+- Fix an issue where the SDK would no longer show new content in React apps.
+- Internal logging improvements.
+
+## v3.6.0--rc4
+**Release Date: Mar 19, 2025**
+- Additional crash protection in web view callback.
+
+## v3.6.0--rc3
+**Release Date: Feb 7, 2025**
+- Fix an issue with Quick Question data callback that was introduced in v3.5.0.
+
+## v3.6.0--rc2
+**Release Date: Feb 3, 2025**
+- Add currency sale and hot tile values to Survey Wall Preview
+
 ## 3.6.0--rc1
 **Release Date: Jan 17, 2025**
 - Additional protection against possible animation crash.
