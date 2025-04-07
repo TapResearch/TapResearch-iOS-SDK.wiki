@@ -1,5 +1,9 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** SDK builds from 3.2.4 and up are code-signed and include a PrivacyInfo.xcprivacy file.</span>
 
+## v3.6.0--rc6
+**Release Date: Mar 26, 2025**
+- Internal logging improvements.
+
 ## v3.6.0--rc5
 **Release Date: Mar 26, 2025**
 - Fix an issue where the SDK would no longer show new content in React apps.
