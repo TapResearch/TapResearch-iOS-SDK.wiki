@@ -2,7 +2,8 @@
 
 ## v3.6.0--rc6
 **Release Date: Mar 26, 2025**
-- Internal logging improvements.
+- Internal logging update.
+- Improved interface documentation in SDK.
 
 ## v3.6.0--rc5
 **Release Date: Mar 26, 2025**
