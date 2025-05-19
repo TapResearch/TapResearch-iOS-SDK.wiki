@@ -37,6 +37,14 @@
 - Smooth-out content dismiss animation.
 - Improve internal logging.
 
+## 3.5.4
+**Release Date: Mar 16, 2025**
+- Enable in-line video playback in surveys.
+
+## 3.5.3
+**Release Date: Feb 7, 2025**
+- Fix an issue with Quick Question data callback that was introduced in v3.5.0.
+
 ## 3.5.2
 **Release Date: Dec 16, 2024**
 - Fix a surveys refresh callback issue.
