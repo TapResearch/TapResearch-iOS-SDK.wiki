@@ -1,5 +1,9 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** A 2.5.13 Legacy SDK update is available as a code-signed build with a PrivacyInfo.xcprivacy file.</span>
 
+## 2.5.15
+**Release Date: Apr 28, 2025**
+- Enable in-line video playback in surveys.
+
 ## 2.5.14
 **Release Date: Nov 8, 2024**
 - Improve internal logging.
