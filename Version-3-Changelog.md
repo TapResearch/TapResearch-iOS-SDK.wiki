@@ -1,5 +1,22 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** SDK builds from 3.2.4 and up are code-signed and include a PrivacyInfo.xcprivacy file.</span>
 
+## v3.6.1
+**Release Date: Mar 16, 2025**
+- Compiler compatibility fix.
+
+## v3.6.0
+**Release Date: Apr 7, 2025**
+- Improved survey content availability check.
+
+## v3.6.0--rc9
+**Release Date: Mar 16, 2025**
+- Improved internal logging.
+
+## v3.6.0--rc8
+**Release Date: Apr 7, 2025**
+- Internal logging update.
+- Update documentation links in README.md
+
 ## v3.6.0--rc7
 **Release Date: Mar 16, 2025**
 - Internal logging update.
