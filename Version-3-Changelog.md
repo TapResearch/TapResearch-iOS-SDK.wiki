@@ -1,5 +1,9 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** SDK builds from 3.2.4 and up are code-signed and include a PrivacyInfo.xcprivacy file.</span>
 
+## v3.6.2
+**Release Date: Oct 2, 2025**
+- Improved webview stability.
+
 ## v3.7.0--rc0
 - Add portrait-lock functionality for iPhone.
 - Safer and stricter handling of parameters to SDK interfaces.
