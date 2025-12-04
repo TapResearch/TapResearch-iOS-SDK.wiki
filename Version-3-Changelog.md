@@ -1,8 +1,12 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** SDK builds from 3.2.4 and up are code-signed and include a PrivacyInfo.xcprivacy file.</span>
 
-# V3.7.1--rc0
+## V3.7.1--rc0
 **Release Date: Nov 17, 2025**
 - Added Grant Boost feature.
+
+## v3.6.3
+**Release Date: Oct 15, 2025**
+- Added `getPlacementDetails` function.
 
 ## v3.6.2
 **Release Date: Oct 2, 2025**
