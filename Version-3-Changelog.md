@@ -1,7 +1,29 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** SDK builds from 3.2.4 and up are code-signed and include a PrivacyInfo.xcprivacy file.</span>
 
-## V3.7.1--rc0
-**Release Date: Nov 17, 2025**
+## v3.7.3
+**Release Date: Mar 24, 2026**
+- Promoted from 3.7.2--rc2.
+
+## v3.7.2--rc2
+**Release Date: Mar 13, 2026**
+- Stable release candidate.
+
+## v3.7.2--rc1
+**Release Date: Mar 26, 2026**
+- Improvements to internal JS handling.
+
+## v3.7.2--beta01
+**Release Date: Feb 6, 2026**
+- Additional protections around displaying TapResearch content
+- Added a category value to TRSurvey
+- UI fix (extend navigation bar color to top of screen)
+
+## v3.7.1--rc1
+**Release Date: Jan 28, 2025**
+- Add Bonus Bar Progress information to placement details.
+
+## v3.7.1--rc0
+**Release Date: Dec 5, 2025**
 - Added Grant Boost feature.
 
 ## v3.6.3
