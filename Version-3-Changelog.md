@@ -1,5 +1,21 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** SDK builds from 3.2.4 and up are code-signed and include a PrivacyInfo.xcprivacy file.</span>
 
+## v3.8.1--beta01
+**Release Date: Oct 5, 2026**
+- Added Profile Qualifications APIs.
+
+## v3.8.0--rc1
+**Release Date: Aug 18, 2026**
+- Fix for show survey with custom parameters.
+
+## v3.8.0--rc0
+**Release Date: Jul 14, 2026**
+- Internal improvements.
+
+## v3.8.0--beta02
+**Release Date: Apr 27, 2026**
+- Internal improvements.
+
 ## v3.7.3
 **Release Date: Mar 24, 2026**
 - Promoted from 3.7.2--rc2.
