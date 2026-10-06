@@ -3,6 +3,7 @@
 ## v3.8.1--beta01
 **Release Date: Oct 5, 2026**
 - Added Profile Qualifications APIs.
+- Minimum required iOS is now v15.0.
 
 ## v3.8.0--rc1
 **Release Date: Aug 18, 2026**
