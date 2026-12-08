@@ -17,7 +17,7 @@
 **Release Date: Apr 27, 2026**
 - Internal improvements.
 
-## v3.7.5
+## v3.7.6
 **Release Date: Dec 8, 2026**
 - Fix for show survey with custom parameters.
 
